@@ -1,0 +1,19 @@
+# System Monitor TUI Configuration
+# Copy this file to ~/.sysmon-tui.toml to customize
+
+# Refresh rate in milliseconds
+refresh_rate = 1000
+
+[theme]
+# Available colors:
+# Black, Red, Green, Yellow, Blue, Magenta, Cyan, Gray,
+# LightRed, LightGreen, LightYellow, LightBlue, LightMagenta, LightCyan, White
+
+bg_color = "Black"
+text_color = "White"
+cpu_color = "Green"
+memory_color = "Blue"
+disk_read_color = "Cyan"
+disk_write_color = "Yellow"
+border_color = "Gray"
+highlight_color = "LightGreen"
